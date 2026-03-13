@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="es">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colegio Preuniversitario de Chihuahua</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      height: 100%;
+      width: 100%;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    @keyframes fadeInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    @keyframes fadeInRight {
+      from {
+        opacity: 0;
+        transform: translateX(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-in-left {
+      animation: fadeInLeft 0.8s ease-out;
+    }
+    .animate-fade-in-right {
+      animation: fadeInRight 0.8s ease-out;
+    }
+    .animate-fade-in-up {
+      animation: fadeInUp 0.8s ease-out;
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full w-full bg-white">
+  <div id="app" class="h-full w-full flex flex-col overflow-auto bg-white">
+   <!-- Navigation -->
+   <nav class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+     <div class="flex items-center gap-3">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.upUn1htuRe8dHXNP3cuingHaHY?rs=1&amp;pid=ImgDetMain&amp;o=7&amp;rm=3" alt="Logo" class="h-10 w-10 rounded-full" loading="lazy" onerror="this.style.background='#fff'; this.alt='Logo';">
+      <h1 id="school-name" class="text-xl font-bold">Colegio Preuniversitario de Chihuahua</h1>
+     </div>
+     <div class="flex gap-2 flex-wrap justify-center md:justify-end">
+      <button onclick="showPage('home')" class="px-3 py-2 rounded hover:bg-blue-800 transition text-xs md:text-sm">Inicio</button> <button onclick="showPage('institutional')" class="px-3 py-2 rounded hover:bg-blue-800 transition text-xs md:text-sm">Institución</button> <button onclick="showPage('programs')" class="px-3 py-2 rounded hover:bg-blue-800 transition text-xs md:text-sm">Programas</button> <button onclick="showPage('admissions')" class="px-3 py-2 rounded hover:bg-blue-800 transition text-xs md:text-sm">Admisiones</button> <button onclick="showPage('services')" class="px-3 py-2 rounded hover:bg-blue-800 transition text-xs md:text-sm">Servicios</button> <button onclick="showPage('news')" class="px-3 py-2 rounded hover:bg-blue-800 transition text-xs md:text-sm">Noticias</button> <button onclick="showPage('contact')" class="px-3 py-2 rounded hover:bg-blue-800 transition text-xs md:text-sm">Contacto</button>
+     </div>
+    </div>
+   </nav><!-- Home Page -->
+   <div id="page-home" class="page-section w-full">
+    <div class="bg-gradient-to-b from-blue-900 via-indigo-800 to-purple-900 text-white py-20 px-4">
+     <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4 animate-fade-in-up">Colegio Preuniversitario de Chihuahua</h2>
+      <p class="text-lg md:text-2xl mb-8 text-blue-100">Tu camino hacia la excelencia académica</p>
+      <div class="flex gap-4 justify-center flex-wrap">
+       <button onclick="showPage('institutional')" class="bg-white text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-blue-50 transition transform hover:scale-105">Conócenos</button> <button onclick="showPage('admissions')" class="bg-cyan-400 text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-cyan-300 transition transform hover:scale-105">Inscríbete</button>
+      </div>
+     </div>
+    </div>
+    <div class="max-w-7xl mx-auto py-16 px-4">
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl border-l-4 border-blue-600 animate-fade-in-up">
+       <i data-lucide="book" style="width: 40px; height: 40px; color: #1e3a8a; margin-bottom: 16px;"></i>
+       <h3 class="text-xl font-bold text-blue-900 mb-2">Excelencia Académica</h3>
+       <p class="text-gray-700">Programas educativos de calidad con metodologías modernas.</p>
+      </div>
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl border-l-4 border-blue-600 animate-fade-in-up" style="animation-delay: 0.1s;">
+       <i data-lucide="users" style="width: 40px; height: 40px; color: #1e3a8a; margin-bottom: 16px;"></i>
+       <h3 class="text-xl font-bold text-blue-900 mb-2">Comunidad Educativa</h3>
+       <p class="text-gray-700">Maestros dedicados y estudiantes comprometidos.</p>
+      </div>
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl border-l-4 border-blue-600 animate-fade-in-up" style="animation-delay: 0.2s;">
+       <i data-lucide="target" style="width: 40px; height: 40px; color: #1e3a8a; margin-bottom: 16px;"></i>
+       <h3 class="text-xl font-bold text-blue-900 mb-2">Tu Futuro</h3>
+       <p class="text-gray-700">Preparación integral para tu éxito profesional.</p>
+      </div>
+     </div>
+    </div>
+   </div><!-- Institutional Page -->
+   <div id="page-institutional" class="page-section w-full hidden">
+    <!-- Misión -->
+    <div class="w-full bg-gradient-to-r from-blue-600 via-blue-500 to-blue-700 text-white py-20 px-4">
+     <div class="max-w-7xl mx-auto">
+      <div class="animate-fade-in-left text-center max-w-2xl mx-auto">
+       <div class="inline-block bg-white text-blue-600 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+        Nuestra Institución
+       </div>
+       <h3 id="mission-title" class="text-4xl md:text-5xl font-bold mb-6">Misión</h3>
+       <p id="mission-text" class="text-lg md:text-xl leading-relaxed mb-8 text-purple-100">Nuestra preparatoria se dedica a formar estudiantes con excelencia académica, valores sólidos y compromiso social, preparándolos para enfrentar los desafíos del mundo moderno.</p><a href="tel:6144161069" class="inline-flex items-center gap-2 bg-white text-purple-600 px-6 py-3 rounded-lg font-bold hover:bg-purple-50 transition transform hover:scale-105"> <i data-lucide="phone" style="width: 20px; height: 20px;"></i> 614 416 1069 </a>
+      </div>
+     </div>
+    </div><!-- Visión -->
+    <div class="w-full bg-gradient-to-r from-teal-500 via-teal-400 to-cyan-500 text-white py-20 px-4">
+     <div class="max-w-7xl mx-auto">
+      <div class="animate-fade-in-right text-center max-w-2xl mx-auto">
+       <div class="inline-block bg-white text-blue-600 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+        Nuestros Objetivos
+       </div>
+       <h3 id="vision-title" class="text-4xl md:text-5xl font-bold mb-6">Visión</h3>
+       <p id="vision-text" class="text-lg md:text-xl leading-relaxed mb-8 text-blue-50">Ser una institución educativa líder, reconocida por su compromiso con la excelencia, la innovación y la formación integral de ciudadanos responsables.</p><a href="https://www.facebook.com/share/1AnGqFqEU7/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white text-blue-600 px-6 py-3 rounded-lg font-bold hover:bg-blue-50 transition transform hover:scale-105"> <i data-lucide="facebook" style="width: 20px; height: 20px;"></i> Síguenos </a>
+      </div>
+     </div>
+    </div><!-- Historia -->
+    <div class="w-full bg-gradient-to-r from-rose-500 via-pink-500 to-red-500 text-white py-20 px-4">
+     <div class="max-w-7xl mx-auto">
+      <div class="animate-fade-in-left text-center max-w-2xl mx-auto">
+       <div class="inline-block bg-white text-blue-600 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+        Nuestros Orígenes
+       </div>
+       <h3 id="history-title" class="text-4xl md:text-5xl font-bold mb-6">Historia</h3>
+       <p id="history-text" class="text-lg md:text-xl leading-relaxed mb-8 text-blue-100">Desde nuestra fundación, hemos mantenido el compromiso de ofrecer educación de calidad. A lo largo de los años, hemos formado miles de estudiantes que hoy son profesionales destacados en diferentes campos.</p><button onclick="showPage('services')" class="inline-flex items-center gap-2 bg-white text-blue-600 px-6 py-3 rounded-lg font-bold hover:bg-blue-50 transition transform hover:scale-105"> <i data-lucide="arrow-right" style="width: 20px; height: 20px;"></i> Conoce Nuestros Servicios </button>
+      </div>
+     </div>
+    </div>
+   </div><!-- Programs Page -->
+   <div id="page-programs" class="page-section w-full hidden">
+    <!-- Program 1 - Semestral -->
+    <div class="w-full bg-gradient-to-b from-blue-900 to-blue-800 text-white py-20 px-4">
+     <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+       <div class="animate-fade-in-left">
+        <div class="inline-block bg-yellow-400 text-blue-900 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+         Programa 1
+        </div>
+        <h3 id="program1-title" class="text-4xl md:text-5xl font-bold mb-6">Programa Semestral</h3>
+        <p id="program1-description" class="text-lg leading-relaxed mb-8 text-blue-100">Nuestro programa semestral ofrece una formación intensiva y concentrada, ideal para estudiantes que buscan completar su educación media superior de manera ágil sin comprometer la calidad académica.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+         <div class="bg-blue-700 p-6 rounded-xl">
+          <i data-lucide="clock" style="width: 32px; height: 32px; margin-bottom: 12px;"></i>
+          <h4 class="font-bold mb-2 text-lg">Duración</h4>
+          <p class="text-blue-100">2 semestres por año</p>
+         </div>
+         <div class="bg-blue-700 p-6 rounded-xl">
+          <i data-lucide="calendar" style="width: 32px; height: 32px; margin-bottom: 12px;"></i>
+          <h4 class="font-bold mb-2 text-lg">Horario</h4>
+          <p class="text-blue-100">Lunes a viernes 8:00 AM - 2:00 PM</p>
+         </div>
+        </div><a href="tel:6144161069" class="inline-flex items-center gap-2 bg-white text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-blue-50 transition transform hover:scale-105"> <i data-lucide="phone" style="width: 20px; height: 20px;"></i> Contactar </a>
+       </div>
+       <div class="animate-fade-in-right">
+        <div class="bg-blue-700 rounded-2xl p-8 shadow-2xl text-center">
+         <i data-lucide="book-open" style="width: 80px; height: 80px; margin: 0 auto 24px;"></i>
+         <h4 class="text-2xl font-bold mb-4">✓ Semestral</h4>
+         <p class="text-blue-100">Formación académica concentrada con horarios flexibles</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Program 2 - Sabatino -->
+    <div class="w-full bg-gradient-to-b from-violet-600 to-violet-700 text-white py-20 px-4">
+     <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+       <div class="animate-fade-in-left">
+        <div class="inline-block bg-yellow-300 text-violet-900 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+         Programa 2
+        </div>
+        <h3 id="program3-title" class="text-4xl md:text-5xl font-bold mb-6">Programa Sabatino</h3>
+        <p id="program3-description" class="text-lg leading-relaxed mb-8 text-violet-100">Disponible en modalidad semestral, nuestro programa sabatino es perfecto para estudiantes que trabajan o tienen otras responsabilidades.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+         <div class="bg-violet-500 p-6 rounded-xl">
+          <i data-lucide="sun" style="width: 32px; height: 32px; margin-bottom: 12px;"></i>
+          <h4 class="font-bold mb-2 text-lg">Duración</h4>
+          <p class="text-violet-100">Flexible</p>
+         </div>
+         <div class="bg-violet-500 p-6 rounded-xl">
+          <i data-lucide="clock" style="width: 32px; height: 32px; margin-bottom: 12px;"></i>
+          <h4 class="font-bold mb-2 text-lg">Horario</h4>
+          <p class="text-violet-100">Sábados 8:00 AM - 3:05 PM</p>
+         </div>
+        </div><a href="tel:6144161069" class="inline-flex items-center gap-2 bg-white text-violet-600 px-8 py-3 rounded-lg font-bold hover:bg-violet-50 transition transform hover:scale-105"> <i data-lucide="phone" style="width: 20px; height: 20px;"></i> Contactar </a>
+       </div>
+       <div class="animate-fade-in-right">
+        <div class="bg-violet-500 rounded-2xl p-8 shadow-2xl text-center">
+         <i data-lucide="sun" style="width: 80px; height: 80px; margin: 0 auto 24px;"></i>
+         <h4 class="text-2xl font-bold mb-4">✓ Sabatino</h4>
+         <p class="text-violet-100">Clases los sábados para personas ocupadas</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div><!-- Admissions Page -->
+   <div id="page-admissions" class="page-section w-full hidden">
+    <div class="max-w-7xl mx-auto py-16 px-4">
+     <h2 class="text-4xl md:text-5xl font-bold text-center text-blue-900 mb-16 animate-fade-in-up">Admisiones e Inscripciones</h2>
+     <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+      <!-- Requisitos -->
+      <div class="animate-fade-in-left">
+       <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl">
+        <div class="flex items-center gap-3 mb-6">
+         <div class="bg-blue-600 text-white rounded-full p-3">
+          <i data-lucide="check-circle" style="width: 24px; height: 24px;"></i>
+         </div>
+         <h3 class="text-2xl font-bold text-blue-900">Requisitos</h3>
+        </div>
+        <div id="admission-requirements" class="text-gray-700 space-y-3">
+         <p>• Certificado de secundaria o equivalente</p>
+         <p>• Identificación oficial (INE o Pasaporte)</p>
+         <p>• Comprobante de domicilio</p>
+         <p>• 4 fotografías tamaño carnet</p>
+         <p>• Acta de nacimiento (copia)</p>
+        </div>
+       </div>
+      </div><!-- Fechas -->
+      <div class="animate-fade-in-right">
+       <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl">
+        <div class="flex items-center gap-3 mb-6">
+         <div class="bg-blue-600 text-white rounded-full p-3">
+          <i data-lucide="calendar" style="width: 24px; height: 24px;"></i>
+         </div>
+         <h3 class="text-2xl font-bold text-blue-900">Fechas Importantes</h3>
+        </div>
+        <div id="admission-dates" class="text-gray-700 space-y-3">
+         <p><strong>Inscripción:</strong> Todo el año</p>
+         <p><strong>Inicio Semestre 1:</strong> Enero</p>
+         <p><strong>Inicio Semestre 2:</strong> Julio</p>
+         <p><strong>Clases Sabatinas:</strong> Disponibles</p>
+        </div>
+       </div>
+      </div>
+     </div><!-- Call to Action -->
+     <div class="text-center bg-gradient-to-r from-blue-900 to-indigo-900 text-white rounded-2xl p-12">
+      <h3 class="text-3xl font-bold mb-4">¿Listo para unirte a nuestra comunidad?</h3>
+      <p class="text-lg mb-8">Contáctanos para obtener más información y comenzar tu registro</p>
+      <div class="flex gap-4 justify-center flex-wrap">
+       <a href="tel:6144161069" class="inline-flex items-center gap-2 bg-white text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-blue-50 transition transform hover:scale-105"> <i data-lucide="phone" style="width: 20px; height: 20px;"></i> Llamar Ahora </a> <a href="https://www.facebook.com/share/1AnGqFqEU7/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-cyan-400 text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-cyan-300 transition transform hover:scale-105"> <i data-lucide="facebook" style="width: 20px; height: 20px;"></i> Mensaje Facebook </a>
+      </div>
+     </div>
+    </div>
+   </div><!-- Services Page -->
+   <div id="page-services" class="page-section w-full hidden">
+    <div class="max-w-7xl mx-auto py-16 px-4">
+     <h2 class="text-4xl md:text-5xl font-bold text-center text-blue-900 mb-16 animate-fade-in-up">Servicios para Estudiantes</h2>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl text-center transform hover:scale-105 transition" style="animation-delay: 0.1s;">
+       <i data-lucide="users" style="width: 48px; height: 48px; color: #1e3a8a; margin: 0 auto 16px;"></i>
+       <h3 class="text-xl font-bold text-blue-900 mb-3">Asesoría Académica</h3>
+       <p class="text-gray-700">Apoyo personalizado de maestros para mejorar tu desempeño académico.</p>
+      </div>
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl text-center transform hover:scale-105 transition" style="animation-delay: 0.2s;">
+       <i data-lucide="activity" style="width: 48px; height: 48px; color: #1e3a8a; margin: 0 auto 16px;"></i>
+       <h3 class="text-xl font-bold text-blue-900 mb-3">Actividades Deportivas</h3>
+       <p class="text-gray-700">Programas de deportes y actividades físicas para mantener una vida saludable.</p>
+      </div>
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl text-center transform hover:scale-105 transition" style="animation-delay: 0.3s;">
+       <i data-lucide="pen-tool" style="width: 48px; height: 48px; color: #1e3a8a; margin: 0 auto 16px;"></i>
+       <h3 class="text-xl font-bold text-blue-900 mb-3">Certificados</h3>
+       <p class="text-gray-700">Expedición de constancias, diplomas y documentos académicos oficiales.</p>
+      </div>
+      <div class="bg-gradient-to-br from-blue-100 to-blue-50 p-8 rounded-xl text-center transform hover:scale-105 transition" style="animation-delay: 0.4s;">
+       <i data-lucide="gift" style="width: 48px; height: 48px; color: #1e3a8a; margin: 0 auto 16px;"></i>
+       <h3 class="text-xl font-bold text-blue-900 mb-3">Becas Estudiantiles</h3>
+       <p class="text-gray-700">Oportunidades de apoyo económico para estudiantes destacados y de escasos recursos.</p>
+      </div>
+     </div>
+    </div>
+   </div><!-- News Page -->
+   <div id="page-news" class="page-section w-full hidden">
+    <div class="max-w-7xl mx-auto py-16 px-4">
+     <h2 class="text-4xl md:text-5xl font-bold text-center text-blue-900 mb-16 animate-fade-in-up">Noticias y Eventos</h2>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="bg-white border-2 border-blue-200 rounded-xl overflow-hidden transform hover:scale-105 transition">
+       <div class="bg-gradient-to-r from-blue-600 to-blue-500 h-32 flex items-center justify-center">
+        <i data-lucide="book-open" style="width: 64px; height: 64px; color: white;"></i>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-bold text-blue-900 mb-2">Inicio Semestral</h3>
+        <p class="text-gray-600 mb-4">Comienza un nuevo semestre lleno de oportunidades y aprendizaje.</p>
+        <p class="text-sm text-blue-600 font-semibold">Enero 2024</p>
+       </div>
+      </div>
+      <div class="bg-white border-2 border-blue-200 rounded-xl overflow-hidden transform hover:scale-105 transition" style="animation-delay: 0.1s;">
+       <div class="bg-gradient-to-r from-blue-600 to-blue-500 h-32 flex items-center justify-center">
+        <i data-lucide="trophy" style="width: 64px; height: 64px; color: white;"></i>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-bold text-blue-900 mb-2">Competencias Deportivas</h3>
+        <p class="text-gray-600 mb-4">Participa en nuestras competencias interescolares y demuestra tu talento.</p>
+        <p class="text-sm text-blue-600 font-semibold">Próximamente</p>
+       </div>
+      </div>
+      <div class="bg-white border-2 border-blue-200 rounded-xl overflow-hidden transform hover:scale-105 transition" style="animation-delay: 0.2s;">
+       <div class="bg-gradient-to-r from-blue-600 to-blue-500 h-32 flex items-center justify-center">
+        <i data-lucide="graduation-cap" style="width: 64px; height: 64px; color: white;"></i>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-bold text-blue-900 mb-2">Ceremonia de Titulación</h3>
+        <p class="text-gray-600 mb-4">Celebra tu graduación junto a tu familia y comunidad educativa.</p>
+        <p class="text-sm text-blue-600 font-semibold">Junio 2024</p>
+       </div>
+      </div>
+      <div class="bg-white border-2 border-blue-200 rounded-xl overflow-hidden transform hover:scale-105 transition" style="animation-delay: 0.3s;">
+       <div class="bg-gradient-to-r from-blue-600 to-blue-500 h-32 flex items-center justify-center">
+        <i data-lucide="sparkles" style="width: 64px; height: 64px; color: white;"></i>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-bold text-blue-900 mb-2">Día de Puertas Abiertas</h3>
+        <p class="text-gray-600 mb-4">Visita nuestras instalaciones y conoce a nuestro equipo educativo.</p>
+        <p class="text-sm text-blue-600 font-semibold">Febrero 2024</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div><!-- Contact Page -->
+   <div id="page-contact" class="page-section w-full hidden">
+    <div class="max-w-7xl mx-auto py-16 px-4">
+     <h2 class="text-4xl md:text-5xl font-bold text-center text-blue-900 mb-16 animate-fade-in-up">Contacto y Ubicación</h2>
+     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <!-- Contact Information -->
+      <div class="space-y-6 animate-fade-in-left">
+       <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl border-2 border-blue-200">
+        <div class="flex items-start gap-4">
+         <div class="bg-blue-600 text-white rounded-full p-3 flex-shrink-0">
+          <i data-lucide="map-pin" style="width: 28px; height: 28px;"></i>
+         </div>
+         <div>
+          <h3 class="font-bold text-xl text-blue-900 mb-2">Ubicación</h3>
+          <p class="text-gray-700">Calle No 1819<br>
+            Colonia Santa Rita<br>
+            Chihuahua, México, 31020</p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl border-2 border-blue-200">
+        <div class="flex items-start gap-4">
+         <div class="bg-blue-600 text-white rounded-full p-3 flex-shrink-0">
+          <i data-lucide="phone" style="width: 28px; height: 28px;"></i>
+         </div>
+         <div>
+          <h3 class="font-bold text-xl text-blue-900 mb-2">Teléfono</h3><a href="tel:6144161069" class="text-blue-600 hover:text-blue-800 transition font-semibold">614 416 1069</a>
+         </div>
+        </div>
+       </div>
+       <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl border-2 border-blue-200">
+        <div class="flex items-start gap-4">
+         <div class="bg-blue-600 text-white rounded-full p-3 flex-shrink-0">
+          <i data-lucide="facebook" style="width: 28px; height: 28px;"></i>
+         </div>
+         <div>
+          <h3 class="font-bold text-xl text-blue-900 mb-2">Síguenos</h3><a href="https://www.facebook.com/share/1AnGqFqEU7/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800 transition font-semibold">Colegio Preuniversitario de Chihuahua</a>
+         </div>
+        </div>
+       </div>
+      </div><!-- Map -->
+      <div class="animate-fade-in-right">
+       <div class="bg-gray-200 rounded-2xl h-96 flex items-center justify-center shadow-lg">
+        <div class="text-center p-8">
+         <i data-lucide="map" style="width: 80px; height: 80px; color: #1e3a8a; margin: 0 auto 16px;"></i>
+         <p class="text-gray-800 font-semibold text-lg mb-2">Calle No 1819</p>
+         <p class="text-gray-700 mb-6">Colonia Santa Rita, Chihuahua</p><a href="https://maps.google.com/?q=Calle+1819+Colonia+Santa+Rita+Chihuahua+Mexico+31020" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-blue-900 text-white px-8 py-3 rounded-lg font-bold hover:bg-blue-800 transition transform hover:scale-105"> <i data-lucide="external-link" style="width: 20px; height: 20px;"></i> Ver en Google Maps </a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div><!-- Footer -->
+  <footer class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white mt-12">
+   <div class="max-w-7xl mx-auto px-4 py-8 text-center">
+    <p>© 2024 Colegio Preuniversitario de Chihuahua. Todos los derechos reservados.</p>
+   </div>
+  </footer>
+  <script>
+    // SDK Configuration
+    const defaultConfig = {
+      school_name: "Colegio Preuniversitario de Chihuahua",
+      mission_title: "Misión",
+      mission_text: "Nuestra preparatoria se dedica a formar estudiantes con excelencia académica, valores sólidos y compromiso social.",
+      vision_title: "Visión",
+      vision_text: "Ser una institución educativa líder, reconocida por su compromiso con la excelencia.",
+      history_title: "Historia",
+      history_text: "Desde nuestra fundación, hemos mantenido el compromiso de ofrecer educación de calidad.",
+      program1_title: "Programa Semestral",
+      program1_description: "Nuestro programa semestral ofrece una formación intensiva y concentrada.",
+      program3_title: "Programa Sabatino",
+      program3_description: "Disponible en modalidad semestral y cuatrimestral para estudiantes que trabajan.",
+      admission_requirements: "• Certificado de secundaria\n• Identificación oficial\n• Comprobante de domicilio\n• 4 fotografías tamaño carnet",
+      admission_dates: "• Inscripción: Todo el año\n• Inicio Semestre 1: Enero\n• Inicio Semestre 2: Julio"
+    };
+
+    let config = { ...defaultConfig };
+
+    const elementSdkConfig = {
+      defaultConfig,
+      onConfigChange: async (newConfig) => {
+        config = newConfig;
+        document.getElementById('school-name').textContent = config.school_name;
+        document.getElementById('mission-title').textContent = config.mission_title;
+        document.getElementById('mission-text').textContent = config.mission_text;
+        document.getElementById('vision-title').textContent = config.vision_title;
+        document.getElementById('vision-text').textContent = config.vision_text;
+        document.getElementById('history-title').textContent = config.history_title;
+        document.getElementById('history-text').textContent = config.history_text;
+        document.getElementById('program1-title').textContent = config.program1_title;
+        document.getElementById('program1-description').textContent = config.program1_description;
+        document.getElementById('program3-title').textContent = config.program3_title;
+        document.getElementById('program3-description').textContent = config.program3_description;
+        document.getElementById('admission-requirements').textContent = config.admission_requirements;
+        document.getElementById('admission-dates').textContent = config.admission_dates;
+
+      },
+      mapToCapabilities: (config) => ({
+        recolorables: [],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ["school_name", config.school_name],
+        ["mission_title", config.mission_title],
+        ["mission_text", config.mission_text],
+        ["vision_title", config.vision_title],
+        ["vision_text", config.vision_text],
+        ["history_title", config.history_title],
+        ["history_text", config.history_text],
+        ["program1_title", config.program1_title],
+        ["program1_description", config.program1_description],
+        ["program3_title", config.program3_title],
+        ["program3_description", config.program3_description],
+        ["admission_requirements", config.admission_requirements],
+        ["admission_dates", config.admission_dates]
+      ])
+    };
+
+    if (window.elementSdk) {
+      window.elementSdk.init(elementSdkConfig);
+    }
+
+    // Page Navigation
+    function showPage(pageName) {
+      const pages = document.querySelectorAll('.page-section');
+      pages.forEach(page => page.classList.add('hidden'));
+      document.getElementById(`page-${pageName}`).classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+
+    // Initialize Lucide icons
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9db7dfa196022f27',t:'MTc3MzM3MTcyMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
